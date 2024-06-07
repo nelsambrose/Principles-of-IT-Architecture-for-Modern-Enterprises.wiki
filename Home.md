@@ -86,5 +86,5 @@ We welcome contributions from the community! If you have insights, examples, or 
 This mini-book is licensed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 ## Contact
-For any questions, suggestions, or feedback, please contact us at [email@example.com](mailto:email@example.com).
+For any questions, suggestions, or feedback, please contact me at [nambrosium@gmail.com](mailto:nambrosium@gmail.com).
 
