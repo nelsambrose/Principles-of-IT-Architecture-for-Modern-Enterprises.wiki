@@ -4,37 +4,9 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
-%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '16px', 'primaryColor': '#f4f1ff'}}}%%
-graph TD
-    %% Main Header
-    Root((IT Architecture Principles))
-    
-    %% Design Branch
-    Design[Design]
-    Root --> Design
-    Design --> Modularity
-    Design --> Decoupling
-    Design --> Interoperability
-    
-    %% Operations Branch
-    Ops[Operations]
-    Root --> Ops
-    Ops --> Automation
-    Ops --> Reliability
-    Ops --> Security
-    
-    %% Strategy Branch
-    Strat[Strategy]
-    Root --> Strat
-    Strat --> Cost[Cost Efficiency]
-    Strat --> Innovation
-    Strat --> UX[User Experience]
-
-    %% Styling for visual engagement
-    style Root fill:#dcd0ff,stroke:#9370db,stroke-width:4px
-    style Design fill:#e0f2f1,stroke:#00897b
-    style Ops fill:#e3f2fd,stroke:#1e88e5
-    style Strat fill:#fce4ec,stroke:#d81b60
+<p align="center">
+  <img src="YOUR_IMAGE_URL_HERE" width="100%" alt="IT Architecture Principles">
+</p>
 
 ## Table of Contents
 
