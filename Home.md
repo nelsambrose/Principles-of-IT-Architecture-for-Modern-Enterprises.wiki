@@ -105,58 +105,29 @@ retrospectives, post-mortems, and iterative refinement.
 
 These practices apply across all 13 principles:
 
-|
- Practice 
-|
- Why it matters 
-|
-|
----
-|
----
-|
-|
-**
-Decouple components
-**
-|
- Easier to test, replace, and scale independently 
-|
-|
-**
-Single Responsibility
-**
-|
- Each component does one thing well 
-|
-|
-**
-Use interfaces/contracts
-**
-|
- Reduces dependencies between systems 
-|
-|
-**
-Dependency injection
-**
-|
- Improves testability and flexibility 
-|
-|
-**
-Modularity
-**
-|
- Isolates faults and simplifies reasoning 
-|
-|
-**
-Automated testing
-**
-|
- Catches regressions early and enables confident change 
-|
+#### Decouple Components
+Design components to function independently, making them easier to test,
+replace, and scale without affecting the wider system.
+
+#### Single Responsibility
+Each component should do one thing well. This reduces complexity and makes
+failures easier to diagnose.
+
+#### Use Interfaces and Contracts
+Define clear boundaries between systems. This reduces tight coupling and makes
+integration and replacement of components straightforward.
+
+#### Dependency Injection
+Pass dependencies in rather than hardcoding them, improving testability and
+making behaviour easier to change.
+
+#### Modularity
+Break systems into self-contained modules to isolate faults and simplify
+reasoning about each part.
+
+#### Automated Testing
+Integrate automated tests at every stage to catch regressions early and give
+the team confidence to make changes.
 
 ---
 
