@@ -4,6 +4,22 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
+```mermaid
+graph TD
+    A[IT Architecture Principles] --> B[Design]
+    A --> C[Operations]
+    A --> D[Strategy]
+    B --> B1[Modularity]
+    B --> B2[Decoupling]
+    B --> B3[Interoperability]
+    C --> C1[Automation]
+    C --> C2[Reliability]
+    C --> C3[Security]
+    D --> D1[Cost Efficiency]
+    D --> D2[Innovation]
+    D --> D3[User Experience]
+```
+
 ## Table of Contents
 
 - [Introduction](#introduction)
