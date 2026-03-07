@@ -4,6 +4,8 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
+<img width="1024" height="223" alt="image" src="https://github.com/user-attachments/assets/47b45383-ce7b-467e-8166-8c0cd7672444" />
+
 <p align="center">
   <img src="(https://github.com/user-attachments/assets/85427074-6e5e-422c-9425-d0ae67896592)" width="100%" alt="IT Architecture Principles">
 </p>
