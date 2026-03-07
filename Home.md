@@ -4,55 +4,8 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
-%%{init: {
-  'theme': 'base',
-  'themeVariables': {
-    'primaryColor': '#ffffff',
-    'primaryTextColor': '#1d1d1f',
-    'primaryBorderColor': '#d2d2d7',
-    'lineColor': '#86868b',
-    'secondaryColor': '#f5f5f7',
-    'tertiaryColor': '#ffffff',
-    'fontFamily': 'SF Pro Display, Segoe UI, Roboto, Helvetica, Arial, sans-serif'
-  }
-} }%%
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7ac689cb-717b-47b5-9784-8b629589443c" />
 
-graph TB
-    %% Class Definitions for Apple-style Aesthetics
-    classDef glass fill:#ffffff,stroke:#d2d2d7,stroke-width:1px,color:#1d1d1f,rx:10,ry:10;
-    classDef hardware fill:#1d1d1f,stroke:#000000,stroke-width:1px,color:#ffffff,rx:8,ry:8;
-    classDef flow stroke:#86868b,stroke-width:2px,stroke-dasharray: 5 5;
-
-    subgraph User_Interface ["&nbsp; Interface Layer &nbsp;"]
-        direction LR
-        A[Client App]:::glass
-        B[Admin Portal]:::glass
-    end
-
-    subgraph Core_Services ["&nbsp; Logic Engine &nbsp;"]
-        direction TB
-        C{API Gateway}:::hardware
-        D[Microservice A]:::glass
-        E[Microservice B]:::glass
-    end
-
-    subgraph Data_Storage ["&nbsp; Persistence &nbsp;"]
-        F[(Primary DB)]:::glass
-        G[(Cloud Cache)]:::glass
-    end
-
-    %% Connections
-    A --> C
-    B --> C
-    C --> D
-    C --> E
-    D --> F
-    E --> G
-
-    %% Styling the Subgraphs (The "Panels")
-    style User_Interface fill:#fbfbfd,stroke:#e5e5e7,stroke-width:2px,color:#86868b
-    style Core_Services fill:#f5f5f7,stroke:#e5e5e7,stroke-width:2px,color:#86868b
-    style Data_Storage fill:#fbfbfd,stroke:#e5e5e7,stroke-width:2px,color:#86868b
 
 ## Table of Contents
 
