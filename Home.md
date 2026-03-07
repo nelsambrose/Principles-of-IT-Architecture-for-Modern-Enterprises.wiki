@@ -4,8 +4,6 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
----
-
 ## Table of Contents
 
 - [Introduction](#introduction)
@@ -146,9 +144,13 @@ Stay updated with emerging trends and technologies shaping the future of IT arch
 ## Conclusion
 By following the principles and best practices outlined in this short mini-book, IT professionals can design robust, scalable, and efficient systems that meet modern business demands.
 
+---
+
 ## References
 - [Books and Articles](#)
 - [Websites and Online Resources](#)
+
+---
 
 ## Contributing
 Contributions are welcome — additional examples, case studies, or corrections to existing content are all valuable.
@@ -171,8 +173,12 @@ Contributions are welcome — additional examples, case studies, or corrections 
    ```
 5. **Open a Pull Request**: Submit your pull request for review.
 
+---
+
 ## License
 This mini-book is licensed under the MIT License. See [LICENSE](LICENSE) for more information.
+
+---
 
 ## Contact
 For any questions, suggestions, or feedback, please contact me at [nambrosium@gmail.com](mailto:nambrosium@gmail.com).
