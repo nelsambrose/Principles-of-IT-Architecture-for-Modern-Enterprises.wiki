@@ -25,8 +25,6 @@ on designing and managing robust IT systems in today's landscape.
 - [Contributing](#contributing)
 
 
----
-
 ## Introduction
 This guide walks through 13 foundational principles that underpin sound IT
 architecture. Whether you are designing a new system from scratch or evaluating
@@ -35,8 +33,6 @@ are scalable, secure, and sustainable over time.
 
 ## The Importance of IT Architecture
 IT architecture is critical in ensuring that systems are scalable, reliable, and capable of meeting business needs. It involves planning and designing the structure of an organization's IT systems, including hardware, software, data, and networks.
-
----
 
 
 ## Key Principles of IT Architecture
@@ -105,7 +101,6 @@ adoption against the cost of technical debt from staying on ageing stacks.
 Regularly review and improve processes, architecture, and team practices through
 retrospectives, post-mortems, and iterative refinement.
 
----
 
 ## Best Practices Summary
 
@@ -135,7 +130,6 @@ reasoning about each part.
 Integrate automated tests at every stage to catch regressions early and give
 the team confidence to make changes.
 
----
 
 ## Case Studies
 Explore real-world applications of the principles and best practices discussed in this mini-book.
@@ -146,13 +140,11 @@ Stay updated with emerging trends and technologies shaping the future of IT arch
 ## Conclusion
 By following the principles and best practices outlined in this short mini-book, IT professionals can design robust, scalable, and efficient systems that meet modern business demands.
 
----
 
 ## References
 - [Books and Articles](#)
 - [Websites and Online Resources](#)
 
----
 
 ## Contributing
 Contributions are welcome — additional examples, case studies, or corrections to existing content are all valuable.
@@ -175,12 +167,10 @@ Contributions are welcome — additional examples, case studies, or corrections 
    ```
 5. **Open a Pull Request**: Submit your pull request for review.
 
----
 
 ## License
 This mini-book is licensed under the MIT License. See [LICENSE](LICENSE) for more information.
 
----
 
 ## Contact
 For any questions, suggestions, or feedback, please contact me at [nambrosium@gmail.com](mailto:nambrosium@gmail.com).
