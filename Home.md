@@ -4,7 +4,7 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
-<img width="1380" height="768" alt="image" src="https://github.com/user-attachments/assets/cad961af-1138-410b-b736-216458ef3536" />
+<img width="690" height="384" alt="image" src="https://github.com/user-attachments/assets/cad961af-1138-410b-b736-216458ef3536" />
 
 ## Table of Contents
 
