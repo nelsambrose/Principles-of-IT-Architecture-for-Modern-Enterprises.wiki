@@ -4,6 +4,8 @@
 A practical mini-book for IT professionals, architects, and business leaders
 on designing and managing robust IT systems in today's landscape.
 
+---
+
 ## Table of Contents
 
 - [Introduction](#introduction)
@@ -24,6 +26,8 @@ on designing and managing robust IT systems in today's landscape.
 - [Best Practices Summary](#best-practices-summary)
 - [Contributing](#contributing)
 
+---
+
 ## Introduction
 This guide walks through 13 foundational principles that underpin sound IT
 architecture. Whether you are designing a new system from scratch or evaluating
@@ -33,8 +37,10 @@ are scalable, secure, and sustainable over time.
 ## The Importance of IT Architecture
 IT architecture is critical in ensuring that systems are scalable, reliable, and capable of meeting business needs. It involves planning and designing the structure of an organization's IT systems, including hardware, software, data, and networks.
 
+---
+
 ## Key Principles of IT Architecture
-## The 13 Key Principles
+### The 13 Key Principles
 
 ### 1. Automation
 Streamline build, deployment, and testing processes to reduce human error and
