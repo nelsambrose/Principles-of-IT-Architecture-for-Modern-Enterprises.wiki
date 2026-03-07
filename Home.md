@@ -174,7 +174,7 @@ By following the principles and best practices outlined in this short mini-book,
 - [Websites and Online Resources](#)
 
 ## Contributing
-I welcome contributions from the community! If you have insights, examples, or additional content that could enhance this mini-book, please feel free to contribute.
+Contributions are welcome — additional examples, case studies, or corrections to existing content are all valuable.
 
 1. **Fork the Repository**: 
    ```sh
@@ -200,23 +200,10 @@ This mini-book is licensed under the MIT License. See [LICENSE](LICENSE) for mor
 ## Contact
 For any questions, suggestions, or feedback, please contact me at [nambrosium@gmail.com](mailto:nambrosium@gmail.com).
 
-
-
-
-
-
-
-## Contributing
-
-Contributions are welcome — additional examples, case studies, or corrections
-to existing content are all valuable.
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-contribution`
-3. Commit your changes: `git commit -m "Describe your change"`
-4. Push the branch: `git push origin feature/your-contribution`
-5. Open a pull request with a clear description
-
 For questions or suggestions, open a
 [GitHub Issue](https://github.com/nelsambrose/Principles-of-IT-Architecture-for-Modern-Enterprises/issues).
+
+
+
+
 
